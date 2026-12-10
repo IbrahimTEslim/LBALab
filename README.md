@@ -13,7 +13,7 @@ and learn how NTFS works — all from your terminal with live disk data.
 
 [![NTFS Toolkit in 30 seconds: reading a boot sector, tracing a file to its LBA, checking residency, and the learning lab](docs/media/ntfs-toolkit.gif)](docs/media/ntfs-toolkit.mp4)
 
-[Watch the 30-second video with sound](docs/media/ntfs-toolkit.mp4). Values shown are examples.
+[Watch the 30-second video with sound](https://github.com/user-attachments/assets/a9d8ea5c-7f5b-4708-8bd6-814438a69687). Values shown are examples.
 
 ---
 
