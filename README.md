@@ -1,4 +1,8 @@
+<div align="center">
+
 # NTFS Toolkit
+
+### A Python toolkit for NTFS forensics, low-level disk analysis, and education
 
 [![PyPI version](https://img.shields.io/pypi/v/ntfs-toolkit.svg)](https://pypi.org/project/ntfs-toolkit/)
 [![Downloads](https://img.shields.io/pypi/dm/ntfs-toolkit)](https://pypi.org/project/ntfs-toolkit/)
@@ -6,14 +10,16 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Platform: Windows](https://img.shields.io/badge/platform-Windows-lightgrey.svg)]()
 
-A Python toolkit for NTFS forensics, low-level disk analysis, and education.
+<a href="https://youtu.be/C7yUDt6F1Vc"><img src="docs/media/ntfs-toolkit-film.jpg" alt="Watch the 30-second NTFS Toolkit film" width="800"></a>
+
+[**Watch the 30-second film**](https://youtu.be/C7yUDt6F1Vc) · [Download](docs/media/ntfs-toolkit.mp4?raw=true)
+
+</div>
+
+---
 
 Read raw disk sectors, map files to physical locations, parse MFT records,
 and learn how NTFS works — all from your terminal with live disk data.
-
-[![NTFS Toolkit in 30 seconds: reading a boot sector, tracing a file to its LBA, checking residency, and the learning lab](docs/media/ntfs-toolkit.gif)](docs/media/ntfs-toolkit.mp4)
-
-[Watch the 30-second video with sound](https://github.com/user-attachments/assets/a9d8ea5c-7f5b-4708-8bd6-814438a69687). Values shown are examples.
 
 ---
 
