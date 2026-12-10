@@ -11,9 +11,9 @@ A Python toolkit for NTFS forensics, low-level disk analysis, and education.
 Read raw disk sectors, map files to physical locations, parse MFT records,
 and learn how NTFS works — all from your terminal with live disk data.
 
-[![NTFS Toolkit in 30 seconds: reading a boot sector, tracing a file to its LBA, checking residency, and the learning lab](docs/media/ntfs-toolkit.gif)](docs/media/ntfs-toolkit.mp4)
+[![NTFS Toolkit in 30 seconds: reading a boot sector, tracing a file to its LBA, checking residency, and the learning lab](docs/media/ntfs-toolkit.gif)](https://youtu.be/C7yUDt6F1Vc)
 
-[Watch the 30-second video with sound](https://github.com/user-attachments/assets/a9d8ea5c-7f5b-4708-8bd6-814438a69687). Values shown are examples.
+[Watch the 30-second video with sound on YouTube](https://youtu.be/C7yUDt6F1Vc). Values shown are examples.
 
 ---
 
